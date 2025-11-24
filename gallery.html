@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Royal Lodge</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gallerystyle.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>ROYAL LODGE</h1>
+                <span>Bed & Breakfast</span>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="index.html#rooms" class="nav-link">Rooms & Suites</a></li>
+                    <li><a href="index.html#amenities" class="nav-link">Amenities</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                    <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Gallery Hero -->
+    <section class="gallery-hero">
+        <div class="container">
+            <h1>Our Gallery</h1>
+            <p>Explore the beauty and comfort of Royal Lodge through our photos</p>
+        </div>
+    </section>
+
+    <!-- Gallery Filters -->
+    <section class="gallery-filters">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="rooms">Rooms</button>
+                <button class="filter-btn" data-filter="amenities">Amenities</button>
+                <button class="filter-btn" data-filter="exterior">Exterior</button>
+                <button class="filter-btn" data-filter="surroundings">Surroundings</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-grid">
+        <div class="container">
+            <div class="grid-container">
+                <div class="grid-item rooms">
+                    <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Standard Room">
+                    <div class="grid-overlay">
+                        <h3>Standard Room</h3>
+                        <p>Comfortable and cozy</p>
+                    </div>
+                </div>
+                <div class="grid-item rooms">
+                    <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Deluxe Suite">
+                    <div class="grid-overlay">
+                        <h3>Deluxe Suite</h3>
+                        <p>Spacious and luxurious</p>
+                    </div>
+                </div>
+                <div class="grid-item amenities">
+                    <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Swimming Pool">
+                    <div class="grid-overlay">
+                        <h3>Swimming Pool</h3>
+                        <p>Refresh and relax</p>
+                    </div>
+                </div>
+                <div class="grid-item exterior">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Lodge Exterior">
+                    <div class="grid-overlay">
+                        <h3>Lodge Exterior</h3>
+                        <p>Beautiful architecture</p>
+                    </div>
+                </div>
+                <div class="grid-item amenities">
+                    <img src="https://images.unsplash.com/photo-1559311646-6a6f6578fd9a?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Dining Area">
+                    <div class="grid-overlay">
+                        <h3>Dining Area</h3>
+                        <p>Delicious meals served</p>
+                    </div>
+                </div>
+                <div class="grid-item surroundings">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Natural Surroundings">
+                    <div class="grid-overlay">
+                        <h3>Natural Beauty</h3>
+                        <p>Scenic views</p>
+                    </div>
+                </div>
+                <div class="grid-item rooms">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Family Suite">
+                    <div class="grid-overlay">
+                        <h3>Family Suite</h3>
+                        <p>Perfect for families</p>
+                    </div>
+                </div>
+                <div class="grid-item amenities">
+                    <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Lounge Area">
+                    <div class="grid-overlay">
+                        <h3>Lounge Area</h3>
+                        <p>Relax and unwind</p>
+                    </div>
+                </div>
+                <div class="grid-item surroundings">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Garden Area">
+                    <div class="grid-overlay">
+                        <h3>Garden Area</h3>
+                        <p>Beautiful landscapes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <div class="lightbox-content">
+            <img id="lightbox-image" src="" alt="Lightbox Image">
+            <div class="lightbox-caption">
+                <h3 id="lightbox-title"></h3>
+                <p id="lightbox-description"></p>
+            </div>
+        </div>
+        <button class="lightbox-nav prev"><i class="fas fa-chevron-left"></i></button>
+        <button class="lightbox-nav next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <!-- Back to Home -->
+    <section class="back-to-home">
+        <div class="container">
+            <a href="index.html" class="btn btn-primary"><i class="fas fa-arrow-left"></i> Back to Home</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <h2>ROYAL LODGE</h2>
+                        <span>Bed & Breakfast</span>
+                    </div>
+                    <p>Experience comfort and luxury in the heart of Thohoyandou</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#rooms">Rooms & Suites</a></li>
+                        <li><a href="index.html#amenities">Amenities</a></li>
+                        <li><a href="index.html#booking">Booking</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Makwarela Township, Thohoyandou</p>
+                    <p><i class="fas fa-phone"></i> +27 15 123 4567</p>
+                    <p><i class="fas fa-envelope"></i> info@royallodge.co.za</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Royal Lodge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="gallery.js"></script>
+</body>
+</html>

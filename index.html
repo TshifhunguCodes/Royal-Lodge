@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Lodge - Bed & Breakfast | Thohoyandou</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>ROYAL LODGE</h1>
+                <span>Bed & Breakfast</span>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#rooms" class="nav-link">Rooms & Suites</a></li>
+                    <li><a href="#amenities" class="nav-link">Amenities</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2>Experience Comfort & Luxury</h2>
+            <p>Escape to Royal Lodge for a memorable stay in the heart of Makwarela</p>
+            <div class="cta-buttons">
+                <a href="#rooms" class="btn btn-primary">VIEW ROOMS</a>
+                <a href="#booking" class="btn btn-secondary">BOOK NOW</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="arrow"></div>
+        </div>
+    </section>
+
+    <!-- Rooms Preview Section -->
+    <section class="rooms-preview" id="rooms">
+        <div class="container">
+            <div class="section-header">
+                <h2>ROOMS & SUITES AVAILABLE</h2>
+                <p>Choose from our selection of comfortable and elegantly designed accommodations</p>
+            </div>
+            <div class="rooms-grid">
+                <div class="room-card" data-room="standard">
+                    <div class="room-image">
+                        <img src="images/r2.jpg" alt="Standard Room">
+                    </div>
+                    <div class="room-info">
+                        <h3>Standard Room</h3>
+                        <p>Comfortable and affordable accommodation with all essential amenities</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-user"></i> 1-2 Guests</span>
+                            <span><i class="fas fa-bed"></i> Queen Bed</span>
+                            <span><i class="fas fa-bath"></i> Ensuite Bathroom</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">R850</span>
+                            <span class="period">per night</span>
+                        </div>
+                        <button class="btn btn-outline view-details">View Details</button>
+                    </div>
+                </div>
+                <div class="room-card" data-room="deluxe">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Deluxe Suite">
+                    </div>
+                    <div class="room-info">
+                        <h3>Deluxe Suite</h3>
+                        <p>Spacious suite with premium amenities and beautiful views</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-user"></i> 2-4 Guests</span>
+                            <span><i class="fas fa-bed"></i> King Bed</span>
+                            <span><i class="fas fa-umbrella-beach"></i> Private Balcony</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">R1,250</span>
+                            <span class="period">per night</span>
+                        </div>
+                        <button class="btn btn-outline view-details">View Details</button>
+                    </div>
+                </div>
+                <div class="room-card" data-room="family">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Family Suite">
+                    </div>
+                    <div class="room-info">
+                        <h3>Family Suite</h3>
+                        <p>Perfect for families with separate sleeping and living areas</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-user"></i> 4-6 Guests</span>
+                            <span><i class="fas fa-bed"></i> Multiple Beds</span>
+                            <span><i class="fas fa-couch"></i> Living Area</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">R1,800</span>
+                            <span class="period">per night</span>
+                        </div>
+                        <button class="btn btn-outline view-details">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section class="amenities" id="amenities">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Amenities</h2>
+                <p>Enjoy our premium facilities and services during your stay</p>
+            </div>
+            <div class="amenities-grid">
+                <div class="amenity-item">
+                    <div class="amenity-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>Free WiFi</h3>
+                    <p>High-speed internet access throughout the lodge</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">
+                        <i class="fas fa-swimming-pool"></i>
+                    </div>
+                    <h3>Swimming Pool</h3>
+                    <p>Relax and refresh in our outdoor swimming pool</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Breakfast Included</h3>
+                    <p>Complimentary breakfast served daily</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">
+                        <i class="fas fa-parking"></i>
+                    </div>
+                    <h3>Free Parking</h3>
+                    <p>Secure parking available for all guests</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3>24/7 Reception</h3>
+                    <p>Our staff is available round the clock to assist you</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Security</h3>
+                    <p>24-hour security for your peace of mind</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking" id="booking">
+        <div class="container">
+            <div class="section-header">
+                <h2>Book Your Stay</h2>
+                <p>Fill out the form below to make a reservation</p>
+            </div>
+            <form class="booking-form" id="bookingForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="checkin">Check-in Date</label>
+                        <input type="date" id="checkin" name="checkin" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="checkout">Check-out Date</label>
+                        <input type="date" id="checkout" name="checkout" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="roomType">Room Type</label>
+                        <select id="roomType" name="roomType" required>
+                            <option value="">Select Room Type</option>
+                            <option value="standard">Standard Room</option>
+                            <option value="deluxe">Deluxe Suite</option>
+                            <option value="family">Family Suite</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">Number of Guests</label>
+                        <select id="guests" name="guests" required>
+                            <option value="">Select Guests</option>
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5">5 Guests</option>
+                            <option value="6">6 Guests</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+                <div class="form-group full-width">
+                    <label for="specialRequests">Special Requests</label>
+                    <textarea id="specialRequests" name="specialRequests" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">BOOK NOW</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact Us</h2>
+                <p>Get in touch with us for any inquiries or assistance</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Address</h3>
+                            <p>Makwarela Township, Thohoyandou, Limpopo, South Africa</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <p>+27 15 123 4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>info@royallodge.co.za</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Reception Hours</h3>
+                            <p>24/7</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="contactName">Your Name</label>
+                            <input type="text" id="contactName" name="contactName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Your Email</label>
+                            <input type="email" id="contactEmail" name="contactEmail" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactSubject">Subject</label>
+                            <input type="text" id="contactSubject" name="contactSubject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Your Message</label>
+                            <textarea id="contactMessage" name="contactMessage" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">SEND MESSAGE</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <h2>ROYAL LODGE</h2>
+                        <span>Bed & Breakfast</span>
+                    </div>
+                    <p>Experience comfort and luxury in the heart of Thohoyandou</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#rooms">Rooms & Suites</a></li>
+                        <li><a href="#amenities">Amenities</a></li>
+                        <li><a href="#booking">Booking</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Makwarela Township, Thohoyandou</p>
+                    <p><i class="fas fa-phone"></i> +27 15 123 4567</p>
+                    <p><i class="fas fa-envelope"></i> info@royallodge.co.za</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Royal Lodge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Room Detail Modal -->
+    <div class="modal" id="roomModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="room-gallery">
+                    <div class="gallery-main">
+                        <img id="modalMainImage" src="" alt="Room Image">
+                    </div>
+                    <div class="gallery-thumbs">
+                        <div class="thumb active"><img src="" alt="Thumbnail 1"></div>
+                        <div class="thumb"><img src="" alt="Thumbnail 2"></div>
+                        <div class="thumb"><img src="" alt="Thumbnail 3"></div>
+                    </div>
+                </div>
+                <div class="room-details">
+                    <h2 id="modalRoomTitle"></h2>
+                    <div class="room-price-modal">
+                        <span class="price" id="modalRoomPrice"></span>
+                        <span class="period">per night</span>
+                    </div>
+                    <p id="modalRoomDescription"></p>
+                    <div class="room-features-modal">
+                        <h3>Room Features</h3>
+                        <div id="modalRoomFeatures"></div>
+                    </div>
+                    <div class="room-amenities">
+                        <h3>Amenities Included</h3>
+                        <div id="modalRoomAmenities"></div>
+                    </div>
+                    <button class="btn btn-primary book-this-room">Book This Room</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal success-modal" id="successModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="success-content">
+                <div class="success-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h2>Thank You!</h2>
+                <p id="successMessage">Your booking request has been submitted successfully. We will contact you shortly to confirm your reservation.</p>
+                <button class="btn btn-primary close-success">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
